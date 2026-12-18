@@ -11,14 +11,6 @@
 - call-limiter — rate limiting, retry and resilience patterns as reusable components, not copy-pasted logic. Published, documented, CI-tested.
 - eprofiler — an observability toolkit for measuring what code actually costs in time, CPU and memory. Published, documented, CI-tested.
 
-personal web site: **[emre.one](https://emre.one)**
-
-### //past_ideas
-
-[ete](https://github.com/eyukselen/ete) — a text editor built from scratch with wxPython. Everyone wants to write one; I actually finished mine.
-
-### // reach me
-
 [emre.one](https://emre.one) · [LinkedIn](https://www.linkedin.com/in/emreyukselen)
 
 <sub>*...and if you came looking for droids, these aren't the ones you are looking for.*</sub>
