@@ -6,11 +6,6 @@
 - Tradeoffs made visible — benchmarks and prototypes over opinions
 - Knowing things from the inside — I'd rather build the component than configure it
 
-## //active personal projects 🌱
-- neodb (python · rust) — a database built from scratch, twice: storage, query execution, and the decisions in between — then rebuilt in a second language to measure where performance actually comes from.
-- call-limiter — rate limiting, retry and resilience patterns as reusable components, not copy-pasted logic. Published, documented, CI-tested.
-- eprofiler — an observability toolkit for measuring what code actually costs in time, CPU and memory. Published, documented, CI-tested.
-
 [emre.one](https://emre.one) · [LinkedIn](https://www.linkedin.com/in/emreyukselen)
 
 <sub>*...and if you came looking for droids, these aren't the ones you are looking for.*</sub>
